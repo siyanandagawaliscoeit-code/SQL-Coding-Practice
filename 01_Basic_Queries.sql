@@ -2,11 +2,6 @@
 -- SQL Coding Practice
 -- Topic: Basic SQL Queries
 
--- Create Database
-CREATE DATABASE CompanyDB;
-
--- Select Database
-USE CompanyDB;
 
 -- Create Employee Table
 CREATE TABLE Employees (
